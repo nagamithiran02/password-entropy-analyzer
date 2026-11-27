@@ -1,4 +1,4 @@
-```markdown
+markdown
 <div align="center">
 
 # 🛡️ CipherGuard — Password Strength & Breach-Pattern Analyzer
@@ -99,4 +99,4 @@ password-entropy-analyzer/
 
 If you want to customize any of the collapsible panels—such as adding sample CLI output, entropy rating thresholds, or passphrase examples—tell me which section to expand next.
 
-```
+
